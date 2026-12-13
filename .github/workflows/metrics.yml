@@ -23,12 +23,14 @@ jobs:
           user: axelfrache
           template: classic
           config_timezone: Europe/Paris
-          base: header, activity, community, repositories, metadata
+          # "repositories" retiré : il affichait 0 stargazers/forkers/watchers (faux).
+          base: header, activity, community, metadata
           base_indepth: yes
           repositories_affiliations: owner, collaborator, organization_member
           plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_colors: github
+          plugin_languages_limit: 6
+          # Couleurs explicites : celles de "github" sortaient en blanc sur fond sombre.
+          plugin_languages_colors: typescript:#3178c6, tsx:#3178c6, javascript:#f1e05a, java:#b07219, go:#00add8, rust:#dea584, css:#9b6bdf, html:#e34c26, yaml:#cb171e, shell:#89e051, dockerfile:#384d54
           plugin_languages_sections: most-used
           plugin_languages_indepth: yes
           plugin_languages_analysis_timeout: 15
