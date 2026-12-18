@@ -18,7 +18,7 @@
 <clipPath id="c"><rect x="32" y="182" width="776" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
 <rect x="32.0" y="182" width="434.3" height="10" fill="#3178c6"/>
 <rect x="466.3" y="182" width="123.5" height="10" fill="#00ADD8"/>
-<rect x="589.8" y="182" width="93.9" height="10" fill="#b07219"/>
+<rect x="589.7" y="182" width="93.9" height="10" fill="#b07219"/>
 <rect x="683.6" y="182" width="63.4" height="10" fill="#cb171e"/>
 <rect x="747.0" y="182" width="38.7" height="10" fill="#663399"/>
 <rect x="785.7" y="182" width="22.3" height="10" fill="#4F5D95"/>
